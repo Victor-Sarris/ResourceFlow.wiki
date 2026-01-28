@@ -9,6 +9,7 @@ O painel principal oferece uma visão macro do calendário mensal, permitindo na
 
 <img width="840" height="540" alt="Captura de tela 2026-01-28 165828" src="https://github.com/user-attachments/assets/fbcf9ecb-ade7-4258-ba11-14c31d9c87f5" />
 
+
 Diário de Atividades
 Uma visão detalhada e cronológica das atividades do dia, com suporte para anotações rápidas e status de cada compromisso.
 
